@@ -5,5 +5,4 @@ node_modules
 composer.lock
 .phpactor.json
 a.php
-
-dist/*.*js
+dist
