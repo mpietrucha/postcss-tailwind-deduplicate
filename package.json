@@ -1,0 +1,40 @@
+{
+    "name": "@mpietrucha/postcss-tailwind-deduplicate",
+    "version": "1.0.0",
+    "repository": "mpietrucha/postcss-tailwind-deduplicate",
+    "license": "MIT",
+    "author": {
+        "name": "Michał Pietrucha",
+        "email": "michal.pietrucha@off-site.pl"
+    },
+    "type": "module",
+    "exports": {
+        ".": {
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.mjs",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "unbuild",
+        "format": "prettier . --write",
+        "watch": "unbuild --watch"
+    },
+    "dependencies": {
+        "@adobe/css-tools": "^4.4.4",
+        "lightningcss": "^1.30.2",
+        "lodash-es": "^4.17.21"
+    },
+    "devDependencies": {
+        "@mpietrucha/prettier": "^1.0.6",
+        "postcss": "^8.5.6",
+        "unbuild": "^3.6.1"
+    },
+    "peerDependencies": {
+        "postcss": "^8.5.6"
+    }
+}
