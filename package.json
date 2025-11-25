@@ -1,6 +1,6 @@
 {
     "name": "@mpietrucha/postcss-tailwind-deduplicate",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "repository": "mpietrucha/postcss-tailwind-deduplicate",
     "license": "MIT",
     "author": {
