@@ -49,8 +49,10 @@ export const createTransformer = input => {
     return new Transformer(input)
 }
 
-export const createFileTransformer = file => {
-    return createTransformer(readFileSync(file))
+export const createFileTransformer = options => {
+    const { input } = options
+
+    return createTransformer(readFileSync(input))
 }
 
 export const createIdentifiers = rule => {

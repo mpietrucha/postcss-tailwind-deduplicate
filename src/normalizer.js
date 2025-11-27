@@ -12,11 +12,9 @@ export class Normalizer {
     }
 
     normalize() {
-        const { code } = transform({
-            code: this.buffer(),
-        })
+        const code = this.buffer()
 
-        return code.toString('utf8')
+        return transform({ code }).code.toString('utf8')
     }
 }
 

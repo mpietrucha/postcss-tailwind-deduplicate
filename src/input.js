@@ -8,7 +8,7 @@ export class Input {
     build(options) {
         this.identifiers = new Set()
 
-        createFileTransformer(options.input).walk(rule => this.handle(rule))
+        createFileTransformer(options).walk(rule => this.handle(rule))
 
         return this.get()
     }
