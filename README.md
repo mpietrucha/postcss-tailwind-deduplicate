@@ -38,4 +38,4 @@ Path to your Tailwind CSS file. The plugin will extract all class definitions fr
 
 ## License
 
-The MIT License (MIT). Please see [License File](LICENSE) for more information.
+MIT
