@@ -49,8 +49,8 @@ export const createTransformer = input => {
     return new Transformer(input)
 }
 
-export const createFileTransformer = (file, encoding = 'utf-8') => {
-    return createTransformer(readFileSync(file, encoding))
+export const createFileTransformer = file => {
+    return createTransformer(readFileSync(file))
 }
 
 export const createIdentifiers = rule => {
