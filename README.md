@@ -20,11 +20,11 @@ Add the plugin to your PostCSS configuration:
 
 ```javascript
 module.exports = {
-  plugins: [
-    require('@mpietrucha/postcss-tailwind-deduplicate')({
-      input: './path/to/your/tailwind-output.css'
-    })
-  ]
+    plugins: [
+        require('@mpietrucha/postcss-tailwind-deduplicate')({
+            input: './path/to/your/tailwind-output.css',
+        }),
+    ],
 }
 ```
 
