@@ -1,6 +1,5 @@
 import { parse, stringify } from '@adobe/css-tools'
 import { readFileSync } from 'fs'
-import { castArray, isUndefined } from 'lodash-es'
 import { createNormalizer } from './normalizer'
 
 export class Transformer {
@@ -28,13 +27,15 @@ export class Transformer {
                 return false
             }
 
-            if (isUndefined(rule.rules)) {
+            if (rule.rules === undefined) {
                 return true
             }
 
-            rule.rules = rule.rules.filter(filter)
+            if (rule.rules.length === 0) {
+                return false
+            }
 
-            return rule.rules.length
+            return (rule.rules = rule.rules.filter(filter))
         }
 
         this.input.stylesheet.rules = this.rules().filter(filter)
@@ -56,7 +57,5 @@ export const createFileTransformer = options => {
 }
 
 export const createIdentifiers = rule => {
-    return castArray(rule.selectors || rule.name)
-        .flat()
-        .filter(Boolean)
+    return [rule.selectors, rule.name].flat().filter(Boolean)
 }

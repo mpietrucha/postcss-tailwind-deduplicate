@@ -1,8 +1,7 @@
 import { existsSync } from 'fs'
-import { isString } from 'lodash-es'
 
 export const validateInput = input => {
-    if (isString(input) && existsSync(input)) {
+    if (typeof input === 'string' && existsSync(input)) {
         return
     }
 
