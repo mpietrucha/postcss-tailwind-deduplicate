@@ -21,7 +21,7 @@
     ],
     "scripts": {
         "build": "unbuild",
-        "format": "prettier . --write",
+        "lint": "prettier . --write",
         "watch": "unbuild --watch"
     },
     "dependencies": {
