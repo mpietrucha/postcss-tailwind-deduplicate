@@ -29,7 +29,7 @@
         "lightningcss": "^1.30.2"
     },
     "devDependencies": {
-        "@mpietrucha/prettier": "^1.0.6",
+        "@mpietrucha/prettier": "^1.0.10",
         "postcss": "^8.5.6",
         "unbuild": "^3.6.1"
     },
