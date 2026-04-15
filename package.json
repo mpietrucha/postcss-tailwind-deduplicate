@@ -30,10 +30,10 @@
     },
     "devDependencies": {
         "@mpietrucha/prettier": "^1.0.6",
-        "postcss": "^8.5.6",
+        "postcss": "^8.5.10",
         "unbuild": "^3.6.1"
     },
     "peerDependencies": {
-        "postcss": "^8.5.6"
+        "postcss": "^8.5.10"
     }
 }
